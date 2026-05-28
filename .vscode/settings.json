@@ -1,0 +1,34 @@
+{
+    "chat.agent.enabled": false,
+    "chat.agent.sandbox.allowUnsandboxedCommands": false,
+    "inlineChat.askInChat": false,
+    "terminal.integrated.initialHint": false,
+    "workbench.commandPalette.showAskInChat": false,
+    "chat.checkpoints.enabled": false,
+    "chat.undoRequests.restoreInput": false,
+    "chat.agent.sandbox.allowAutoApprove": false,
+    "chat.agent.thinking.generateTitles": false,
+    "chat.agent.codeBlockProgress": false,
+    "chat.agent.thinking.terminalTools": false,
+    "chat.viewSessions.enabled": false,
+    "chat.extensionTools.enabled": false,
+    "chat.tools.autoExpandFailures": false,
+    "chat.tools.terminal.enableAutoApprove": false,
+    "chat.tools.terminal.preventShellHistory": false,
+    "chat.agentFilesLocations": {
+        ".claude/agents": false,
+        "~/.copilot/agents": false,
+        ".github/agents": false
+    },
+    "chat.detectParticipant.enabled": false,
+    "chat.implicitContext.suggestedContext": false,
+    "chat.includeApplyingInstructions": false,
+    "inlineChat.fixDiagnostics": false,
+    "chat.editRequests": "none",
+    "chat.agent.thinking.collapsedTools": "off",
+    "chat.agent.thinking.phrases": {
+        
+        "mode": "append",
+        "phrases": []
+    }
+}
